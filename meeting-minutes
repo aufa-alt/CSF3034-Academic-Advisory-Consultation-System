@@ -11,10 +11,10 @@
 ---
 
 ## 1. Attendance
-* [x] Muhammad Fitri Bin Asmadi (S88487) – Team Leader
-* [x] Aufa Nazuha Binti Mohd Nazri (S85139) – UI/UX Designer
-* [x] Nur Amalin Aisyah Binti Rosdi (S87402) – System Analyst and Documentation
-* [x] Ahmad Ihab Halim Bin Mohd Zamani (S87287) – Developer and Testing
+*  Muhammad Fitri Bin Asmadi (S88487) – Team Leader
+*  Aufa Nazuha Binti Mohd Nazri (S85139) – UI/UX Designer
+*  Nur Amalin Aisyah Binti Rosdi (S87402) – System Analyst and Documentation
+*  Ahmad Ihab Halim Bin Mohd Zamani (S87287) – Developer and Testing
 
 ---
 
@@ -26,9 +26,9 @@
 ---
 
 ## 3. Discussion & Key Decisions
-* **[Topic 1]:** [Ringkasan perbincangan dan keputusan yang dipersetujui]
-* **[Topic 2]:** [Contoh: Semakan aliran tempahan slot, kelulusan pensyarah, atau kemas kini struktur laporan]
-* **[Topic 3]:** [Catatan isu atau perubahan jika ada]
+* **Alignment with Rubric & Milestone 1:** Reviewed existing content from Milestone 1 and identified missing or incomplete sections required for the final report, including Software Development Process (with diagram), full team profiles/bios, GitHub activity details, Use Case Diagram, UI wireframes/mockups, References, and Appendices.
+* **Consistency Across Requirements, Design & System Flow:** Agreed to ensure functional requirements, non-functional requirements, UI screens, and system workflow (such as slot status updates, booking approval/rejection, and appointment tracking) match consistently across the report and implementation.
+* **Writing Quality, Formatting & GenAI Policy:** Decided to standardize report formatting (Times New Roman 12, 1.5 line spacing, clear headings/numbering, within the 50-page limit excluding appendices), refine wording and clarity, verify citations, and ensure every member understands all report content thoroughly for the presentation.
 
 ---
 
@@ -36,14 +36,14 @@
 
 | No. | Task / Action Item | Assigned To | Due Date | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | [Contoh: Kemas kini dokumentasi & semak keperluan] | Nur Amalin Aisyah | [DD Month YYYY] | In Progress |
-| 2 | [Contoh: Kemas kini UI/wireframe modul] | Aufa Nazuha | [DD Month YYYY] | In Progress |
-| 3 | [Contoh: Pembangunan / pengujian / integrasi modul] | Ahmad Ihab Halim | [DD Month YYYY] | In Progress |
-| 4 | [Contoh: Pantau jadual, GitHub issues & koordinasi] | Muhammad Fitri | [DD Month YYYY] | In Progress |
+| 1 | Revise and compile report sections, check rubric alignment, formatting, citations, and appendices | Nur Amalin Aisyah |
+| 2 | Update and provide clear UI wireframes/mockups and descriptions aligned with modules | Aufa Nazuha |
+| 3 | Provide testing/integration notes, system workflow details, and technical verification points | Ahmad Ihab Halim | 
+| 4 | Review overall report flow, update project planning/GitHub activity summary, and track deadlines | Muhammad Fitri |
 
 ---
 
-## 5.  Second Meeting
+## Second Meeting
 * **Date:** [20 November 2026]
-* **Time:** [9PM-11PM]
-* **Main Focus:** [Discussion on improving reports]
+* **Time:** [9PM-10.30PM]
+* **Main Focus:** Final proofreading of the complete report before submission and initial presentation planning.
