@@ -1,50 +1,120 @@
-# Academic Advisory and Consultation System
+# Academic Advisory and Consultation System (AACS)
 
-**Course:** CSF3143 Basics of Software Engineering (Academic Session 2026/2027, Semester I)  
-**Institution:** Universiti Malaysia Terengganu (UMT)  
-**Lecturer:** Ts. Mohammad Aizat Bin Basir  
+## Project Information
 
-## Project Overview
+| Information | Details |
+| :--- | :--- |
+| Course | CSF3143 Basics of Software Engineering |
+| Academic Session | 2026/2027, Semester I |
+| Institution | Universiti Malaysia Terengganu (UMT) |
+| Lecturer | Ts. Mohammad Aizat Bin Basir |
 
-The **Academic Advisory and Consultation System** is a web-based platform proposed to manage and organize consultation appointments between university students and lecturers within the UMT campus. Currently, arranging consultations often leads to scheduling conflicts, overlapping requests, missed sessions, or wasted trips when students check availability through informal channels such as WhatsApp, Telegram, or walk-ins.
+## 1.0 Project Overview
 
-This system provides a centralized place for students to view their registered subject lecturers and academic mentor, check live consultation slot availability, submit booking requests with a consultation purpose, and track appointment statuses (`Pending`, `Approved`, or `Rejected`), while allowing lecturers to manage consultation hours, block unavailable times, and approve or reject requests.
+The Academic Advisory and Consultation System (AACS) is a proposed web-based system designed to simplify and organize academic consultation appointments between students and lecturers at Universiti Malaysia Terengganu (UMT).
 
-## Team Members & Module Responsibilities
+The system aims to address scheduling conflicts, overlapping appointment requests, missed consultations, and communication difficulties by providing a centralized platform for managing academic consultations.
 
-| No. | Name | Matric No. | Role & Module Focus |
-| :--- | :--- | :--- | :--- |
-| 1 | Muhammad Fitri Bin Asmadi | S88487 | Team Leader (coordination, task distribution, progress tracking & admin/account scope) |
-| 2 | Nur Amalin Aisyah Binti Rosdi | S87402 | System Analyst & Documentation (requirements analysis, documentation & Module 4: Appointment Tracking & Notifications) |
-| 3 | Aufa Nazuha Binti Mohd Nazri | S85139 | UI/UX Designer (interface design, wireframes/mock-ups & Module 2: Lecturer Schedule & Availability Management) |
-| 4 | Ahmad Ihab Halim Bin Mohd Zamani | S87287 | Developer & Testing (system development, testing & Module 1: User Authentication & Profile Management / Module 3: Real-Time Slot Checking & Consultation Booking) |
+Students can view their assigned lecturers and academic mentors, check consultation schedules, select available time slots, and submit appointment requests with a consultation purpose.
 
-## Core Functional Modules
+Each appointment request remains pending until the lecturer reviews and approves or rejects it. Students can track their appointment status through the system.
 
-* **Module 1 – User Authentication & Profile Management:** Registration and login using official university email and password, role-based routing (student, lecturer, administrator), profile updates, and password reset.
-* **Module 2 – Lecturer Schedule & Availability Management:** Setting and updating weekly consultation hours alongside class schedules, configuring slot durations, blocking dates/times, and updating slot status (`Available`, `Booked`, `Unavailable`).
-* **Module 3 – Real-Time Slot Checking & Consultation Booking:** Searching lecturers by name, department, or course code, viewing consultation timetables, submitting a reason for consultation, confirming bookings, and locking booked slots to prevent double-booking.
-* **Module 4 – Appointment Tracking & Notifications:** Viewing upcoming, completed, and cancelled consultations, cancelling or rescheduling within cutoff time with automatic slot release, and displaying clear status alerts.
+### 1.1 Project Objectives
 
-## Repository Structure
+- Simplify the academic consultation booking process.
+- Allow students to check lecturer availability.
+- Reduce scheduling conflicts and prevent double-booking.
+- Improve communication between students and lecturers.
+- Allow lecturers to manage and review consultation requests.
+- Provide clear appointment status updates.
 
-* `docs/` — Milestone documents (`Milestone 1`, `Milestone 2`) and the final project report.
-* `elicitation/` — Meeting minutes, interview notes, survey summaries, observation records, and permitted meeting evidence.
-* `design/` — UML Use Case diagrams and UI wireframes or mock-ups.
-* `src/` — Source code organized by module and testing files.
+## 2.0 Team Members & Module Responsibilities
 
-## Project Timeline & Milestones
+| No. | Name | Matric No. | Project Role | Assigned Module / Scope |
+| :---: | :--- | :---: | :--- | :--- |
+| 1 | Muhammad Fitri Bin Asmadi | S88487 | Team Leader | Admin & Account Management |
+| 2 | Nur Amalin Aisyah Binti Rosdi | S87402 | System Analyst & Documentation | Module 4 |
+| 3 | Aufa Nazuha Binti Mohd Nazri | S85139 | UI/UX Designer | Module 2 |
+| 4 | Ahmad Ihab Halim Bin Mohd Zamani | S87287 | Developer & Testing | Module 1 & Module 3 |
 
-* **22 Oct 2026:** Group formation, project title, and GitHub repository submission (Week 3)
-* **27 Oct 2026:** Project background, problem statement, and requirement gathering
-* **5 Nov 2026:** GP Milestone 1 – Requirements & Use Case Model (Week 5)
-* **19 Nov 2026:** GP Milestone 2 – System Design (Week 7)
-* **24 Dec 2026:** Submission of GP Final Report (Week 12)
-* **3–7 Jan 2027:** GP Presentation (Week 14)
+### 2.1 Roles & Responsibilities
 
-## Collaboration & Usage Notes
+- **Team Leader:** Coordinate team activities, distribute tasks, monitor project progress, and ensure deadlines are met.
 
-* All four team members and the course lecturer are added as collaborators on this repository.
-* Progress, meeting minutes, requirements evidence, design updates, issues, and commits are tracked here throughout the semester.
-* Any Generative AI assistance used during coursework is limited to permissible brainstorming, concept clarification, proofreading, or technical support with proper synthesis, verification, and declaration in line with course guidelines.
-```[cite: 1, 2, 3, 4, 8, 9, 10, 12, 16, 17, 18, 19, 20]
+- **System Analyst & Documentation:** Analyse system requirements, prepare project documentation, and ensure the system meets its objectives.
+
+- **UI/UX Designer:** Design user interfaces, dashboards, wireframes, and mock-ups to support system functionality and usability.
+
+- **Developer & Testing:** Develop system functions, implement consultation booking features, and conduct functional testing.
+
+## 3.0 Core Functional Modules
+
+### Module 1: User Authentication & Profile Management
+
+- User registration and login.
+- Role-based access for students, lecturers, and administrators.
+- User profile management.
+- Password reset.
+
+### Module 2: Lecturer Schedule & Availability Management
+
+- Manage weekly consultation hours.
+- Configure consultation slot duration.
+- Block unavailable dates and times.
+- Update consultation slot availability.
+
+### Module 3: Real-Time Slot Checking & Consultation Booking
+
+- Search lecturers by name, department, or course code.
+- View lecturer profiles and consultation schedules.
+- Select an available consultation time slot.
+- Submit appointment requests with a consultation purpose.
+- Allow lecturers to approve or reject appointment requests.
+- Prevent overlapping appointments and double-booking.
+
+### Module 4: Appointment Tracking & Notifications
+
+- Track appointment status (Pending, Approved, or Rejected).
+- View upcoming, completed, and cancelled consultations.
+- Cancel or reschedule appointments within the permitted time limit.
+- Update slot availability when appointments are cancelled or rescheduled.
+- Display appointment notifications and status updates.
+
+## 4.0 Repository Structure
+
+| Folder | Description |
+| :--- | :--- |
+| [GP milestone 1](./GP%20milestone%201) | Project background and system requirements. |
+| [GP milestone 2](./GP%20milestone%202) | Use case diagram and user interface designs. |
+| [elicitation](./elicitation) | Requirement gathering evidence and questionnaire responses. |
+| [meeting-gallery](./meeting-gallery) | Meeting minutes and meeting photographs. |
+
+## 5.0 Project Timeline & Milestones
+
+| Date | Project Activity |
+| :--- | :--- |
+| 22 October 2026 | Project selection and planning |
+| 27 October 2026 | Project background and requirement gathering |
+| 5 November 2026 | Milestone 1: Requirements and Use Case Modeling |
+| 7 November 2026 | Requirements review and system design preparation |
+| 19 November 2026 | Milestone 2: System Design |
+| 30 November 2026 | Database and user interface development |
+| 5 December 2026 | Student module development |
+| 10 December 2026 | Lecturer module development |
+| 15 December 2026 | System integration, testing, and debugging |
+| 24 December 2026 | Final Report Submission |
+| 30 December 2026 | Final presentation preparation |
+| 3–7 January 2027 | Project Presentation |
+
+## 6.0 Team Collaboration
+
+GitHub serves as the primary collaboration platform for managing and monitoring project activities throughout the semester.
+
+Project activities include:
+
+- Managing project documentation.
+- Recording meeting minutes and requirement gathering evidence.
+- Uploading system designs and interface prototypes.
+- Managing tasks and tracking project progress.
+- Recording individual contributions through regular commits.
+- Collaborating with team members and the course lecturer.
