@@ -88,6 +88,9 @@ Each appointment request remains pending until the lecturer reviews and approves
 | [GP milestone 2](./GP%20milestone%202) | Use case diagram and user interface designs. |
 | [elicitation](./elicitation) | Requirement gathering evidence and questionnaire responses. |
 | [meeting-gallery](./meeting-gallery) | Meeting minutes and meeting photographs. |
+| [design](./design) | System design resources and design materials. |
+| [docs](./docs) | Additional project documentation and supporting files. |
+| [src](./src) | Source code and system implementation files. |
 
 ## 5.0 Project Timeline & Milestones
 
